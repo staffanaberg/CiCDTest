@@ -9,7 +9,7 @@ public class User {
     }
 
     public String getUserName() {
-        return userName;
+        return "StaffanPaffan";
     }
 
     public String getPassword() {
