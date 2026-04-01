@@ -31,7 +31,7 @@ public class UserTest {
     }
     @Test
     public void testSetUserName() {
-        User user = new User("Staffan", "text2");
+        User user = new User("Staffan", "text 34");
         user.setUserName("AlanT");
         String expected = "AlanT";
         String actual = user.getUserName();
